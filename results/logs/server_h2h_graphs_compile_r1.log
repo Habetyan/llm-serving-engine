@@ -1,0 +1,8 @@
+engine ready {'weights_gb': 3.2, 'kv_gb': 2.9, 'kv_tokens': 27136, 'num_blocks': 1696, 'block_size': 16, 'mode': 'continuous', 'quant': None, 'attn': 'triton', 'cuda_graphs': True, 'prefill_attn': 'loop', 'watermark': 1, 'prefix_caching': False}
+engine/server.py:94: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event('startup')

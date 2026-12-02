@@ -1,0 +1,12 @@
+# Versions every result in REPORT.md was measured with (Python 3.12, CUDA 13, RTX 4070 Laptop GPU).
+torch==2.11.0
+triton==3.6.0
+transformers==4.57.3
+huggingface_hub==0.36.0
+safetensors>=0.4
+numpy==1.26.4
+fastapi==0.115.6
+uvicorn==0.34.0
+httpx==0.28.1
+matplotlib==3.9.2
+# vLLM, for the comparison only, goes in its own environment: python -m venv .venv-vllm && .venv-vllm/bin/pip install vllm==0.34.0

@@ -1,0 +1,47 @@
+English    passages/s 11.87  output tokens/passage 111  e2e p50 2.2s  fit in KV 171
+Armenian   passages/s 1.48  output tokens/passage 589  e2e p50 18.3s  fit in KV 32
+Russian    passages/s 5.55  output tokens/passage 200  e2e p50 4.5s  fit in KV 95
+German     passages/s 7.07  output tokens/passage 173  e2e p50 4.0s  fit in KV 111
+French     passages/s 6.76  output tokens/passage 175  e2e p50 3.9s  fit in KV 109
+Spanish    passages/s 7.14  output tokens/passage 169  e2e p50 3.7s  fit in KV 113
+Chinese    passages/s 9.45  output tokens/passage 124  e2e p50 2.6s  fit in KV 153
+Japanese   passages/s 7.41  output tokens/passage 164  e2e p50 3.5s  fit in KV 116
+Korean     passages/s 6.07  output tokens/passage 187  e2e p50 4.2s  fit in KV 102
+Arabic     passages/s 6.55  output tokens/passage 181  e2e p50 4.1s  fit in KV 105
+Hindi      passages/s 1.92  output tokens/passage 482  e2e p50 14.1s  fit in KV 40
+Georgian   passages/s 1.51  output tokens/passage 574  e2e p50 18.1s  fit in KV 33
+Greek      passages/s 1.62  output tokens/passage 543  e2e p50 16.4s  fit in KV 35
+Hebrew     passages/s 7.22  output tokens/passage 166  e2e p50 3.6s  fit in KV 115
+Turkish    passages/s 6.50  output tokens/passage 177  e2e p50 4.0s  fit in KV 108
+Persian    passages/s 3.89  output tokens/passage 281  e2e p50 7.0s  fit in KV 68
+Ukrainian  passages/s 3.84  output tokens/passage 281  e2e p50 7.1s  fit in KV 68
+Amharic    passages/s 2.14  output tokens/passage 444  e2e p50 12.5s  fit in KV 43
+Tamil      passages/s 1.17  output tokens/passage 675  e2e p50 23.5s  fit in KV 28
+Swahili    passages/s 5.37  output tokens/passage 213  e2e p50 5.0s  fit in KV 90
+# Serving cost per language (engine, continuous batching, Qwen3-1.7B)
+
+Same 64 passages in each language, 32 concurrent clients; each request generates the passage in its language. Relative columns compare with English.
+
+| Language | Output tokens per passage | Passages/s | vs English | Median latency (s) | vs English | Requests that fit in KV |
+|---|---|---|---|---|---|---|
+| English | 111 | 11.87 | 1.00x | 2.2 | 1.0x | 171 |
+| Chinese | 124 | 9.45 | 0.80x | 2.6 | 1.2x | 153 |
+| Japanese | 164 | 7.41 | 0.62x | 3.5 | 1.6x | 116 |
+| Hebrew | 166 | 7.22 | 0.61x | 3.6 | 1.6x | 115 |
+| Spanish | 169 | 7.14 | 0.60x | 3.7 | 1.7x | 113 |
+| German | 173 | 7.07 | 0.60x | 4.0 | 1.8x | 111 |
+| French | 175 | 6.76 | 0.57x | 3.9 | 1.8x | 109 |
+| Arabic | 181 | 6.55 | 0.55x | 4.1 | 1.9x | 105 |
+| Turkish | 177 | 6.50 | 0.55x | 4.0 | 1.8x | 108 |
+| Korean | 187 | 6.07 | 0.51x | 4.2 | 1.9x | 102 |
+| Russian | 200 | 5.55 | 0.47x | 4.5 | 2.1x | 95 |
+| Swahili | 213 | 5.37 | 0.45x | 5.0 | 2.3x | 90 |
+| Persian | 281 | 3.89 | 0.33x | 7.0 | 3.2x | 68 |
+| Ukrainian | 281 | 3.84 | 0.32x | 7.1 | 3.2x | 68 |
+| Amharic | 444 | 2.14 | 0.18x | 12.5 | 5.8x | 43 |
+| Hindi | 482 | 1.92 | 0.16x | 14.1 | 6.5x | 40 |
+| Greek | 543 | 1.62 | 0.14x | 16.4 | 7.5x | 35 |
+| Georgian | 574 | 1.51 | 0.13x | 18.1 | 8.3x | 33 |
+| Armenian | 589 | 1.48 | 0.12x | 18.3 | 8.4x | 32 |
+| Tamil | 675 | 1.17 | 0.10x | 23.5 | 10.8x | 28 |
+ALL_DONE

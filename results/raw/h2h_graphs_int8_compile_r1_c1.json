@@ -1,0 +1,192 @@
+{
+ "label": "graphs_int8_compile_r1",
+ "url": "http://127.0.0.1:8000",
+ "trace": "bench/traces/mixed.jsonl",
+ "concurrency": 1,
+ "summary": {
+  "requests": 12,
+  "ok": 12,
+  "errors": 0,
+  "wall_s": 27.82,
+  "req_per_s": 0.431,
+  "output_tok_per_s": 98.9,
+  "total_tok_per_s": 327.9,
+  "ttft_ms": {
+   "mean": 66.8,
+   "p50": 62.2,
+   "p90": 109.4,
+   "p99": 115.1
+  },
+  "tpot_ms": {
+   "mean": 9.8,
+   "p50": 9.8,
+   "p90": 10.1,
+   "p99": 10.2
+  },
+  "e2e_ms": {
+   "mean": 2318.4,
+   "p50": 2523.4,
+   "p90": 3475.5,
+   "p99": 3663.1
+  }
+ },
+ "server_stats": {
+  "weights_gb": 1.89,
+  "kv_gb": 4.17,
+  "kv_tokens": 39056,
+  "num_blocks": 2441,
+  "block_size": 16,
+  "mode": "continuous",
+  "quant": "int8",
+  "attn": "triton",
+  "cuda_graphs": true,
+  "prefill_attn": "loop",
+  "watermark": 1,
+  "prefix_caching": false,
+  "steps": 2751,
+  "preemptions": 0,
+  "model_time": 27.743829131839448,
+  "tokens_computed": 9110,
+  "batch_seqs": 2751,
+  "graph_steps": 2739,
+  "step_wall": 27.761984365184617,
+  "running_sum": 2739,
+  "push_time": 0.00954558291414287,
+  "prefix_hits": 0,
+  "prefix_lookups": 0
+ },
+ "requests": [
+  {
+   "id": 0,
+   "start": 35924.20879386,
+   "end": 35926.643373574,
+   "ttft": 0.11029901800066,
+   "e2e": 2.434579713997664,
+   "prompt_tokens": 883,
+   "completion_tokens": 229,
+   "chunks": 229,
+   "tpot": 0.010194213578934228
+  },
+  {
+   "id": 1,
+   "start": 35926.643382922,
+   "end": 35929.255681194,
+   "ttft": 0.11570471600134624,
+   "e2e": 2.6122982720044092,
+   "prompt_tokens": 937,
+   "completion_tokens": 247,
+   "chunks": 247,
+   "tpot": 0.010148754292695378
+  },
+  {
+   "id": 2,
+   "start": 35929.255692411,
+   "end": 35932.11731541,
+   "ttft": 0.03892006999376463,
+   "e2e": 2.8616229990002466,
+   "prompt_tokens": 316,
+   "completion_tokens": 293,
+   "chunks": 293,
+   "tpot": 0.009666790852761925
+  },
+  {
+   "id": 3,
+   "start": 35932.117322161,
+   "end": 35933.98465922,
+   "ttft": 0.05685716099833371,
+   "e2e": 1.8673370589967817,
+   "prompt_tokens": 455,
+   "completion_tokens": 187,
+   "chunks": 187,
+   "tpot": 0.009733762892464774
+  },
+  {
+   "id": 4,
+   "start": 35933.984665983,
+   "end": 35937.251492365,
+   "ttft": 0.04672297700017225,
+   "e2e": 3.2668263820014545,
+   "prompt_tokens": 414,
+   "completion_tokens": 330,
+   "chunks": 330,
+   "tpot": 0.009787548343468943
+  },
+  {
+   "id": 5,
+   "start": 35937.251499187,
+   "end": 35938.319796962,
+   "ttft": 0.06757999100227607,
+   "e2e": 1.0682977750038845,
+   "prompt_tokens": 554,
+   "completion_tokens": 103,
+   "chunks": 103,
+   "tpot": 0.009810958666682435
+  },
+  {
+   "id": 6,
+   "start": 35938.319803152,
+   "end": 35939.102896961,
+   "ttft": 0.02964932099712314,
+   "e2e": 0.7830938089973642,
+   "prompt_tokens": 194,
+   "completion_tokens": 80,
+   "chunks": 80,
+   "tpot": 0.009537272000003053
+  },
+  {
+   "id": 7,
+   "start": 35939.102903415,
+   "end": 35940.806724869,
+   "ttft": 0.10173092400509631,
+   "e2e": 1.7038214540007175,
+   "prompt_tokens": 848,
+   "completion_tokens": 160,
+   "chunks": 160,
+   "tpot": 0.01007604106915485
+  },
+  {
+   "id": 8,
+   "start": 35940.806731412,
+   "end": 35944.305402006,
+   "ttft": 0.09379813600389753,
+   "e2e": 3.4986705940027605,
+   "prompt_tokens": 752,
+   "completion_tokens": 340,
+   "chunks": 340,
+   "tpot": 0.01004387155751877
+  },
+  {
+   "id": 9,
+   "start": 35944.305408704,
+   "end": 35945.134692091,
+   "ttft": 0.044928632996743545,
+   "e2e": 0.8292833870000322,
+   "prompt_tokens": 362,
+   "completion_tokens": 82,
+   "chunks": 82,
+   "tpot": 0.009683392024731959
+  },
+  {
+   "id": 10,
+   "start": 35945.134698785,
+   "end": 35948.818160352,
+   "ttft": 0.026897821000602562,
+   "e2e": 3.683461567001359,
+   "prompt_tokens": 131,
+   "completion_tokens": 382,
+   "chunks": 382,
+   "tpot": 0.009597280173230333
+  },
+  {
+   "id": 11,
+   "start": 35948.818166858,
+   "end": 35952.030008852,
+   "ttft": 0.06795199699990917,
+   "e2e": 3.2118419940015883,
+   "prompt_tokens": 525,
+   "completion_tokens": 318,
+   "chunks": 318,
+   "tpot": 0.009917634059942206
+  }
+ ]
+}

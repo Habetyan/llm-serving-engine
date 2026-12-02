@@ -1,0 +1,410 @@
+{
+ "Qwen3 (served here, 152k vocab)": {
+  "eng_Latn": {
+   "tokens_per_sentence": 27.293478260869566,
+   "chars_per_token": 4.777741573440498,
+   "premium_vs_english": 1.0
+  },
+  "hye_Armn": {
+   "tokens_per_sentence": 143.93774703557312,
+   "chars_per_token": 1.001997734527855,
+   "premium_vs_english": 5.273704789833822
+  },
+  "rus_Cyrl": {
+   "tokens_per_sentence": 47.89624505928854,
+   "chars_per_token": 2.931567328918322,
+   "premium_vs_english": 1.7548604322797872
+  },
+  "deu_Latn": {
+   "tokens_per_sentence": 42.547430830039524,
+   "chars_per_token": 3.57213525941753,
+   "premium_vs_english": 1.5588863545852791
+  },
+  "fra_Latn": {
+   "tokens_per_sentence": 43.17588932806324,
+   "chars_per_token": 3.6089165560488854,
+   "premium_vs_english": 1.5819123130951087
+  },
+  "spa_Latn": {
+   "tokens_per_sentence": 41.55237154150198,
+   "chars_per_token": 3.73453663408718,
+   "premium_vs_english": 1.5224285869447158
+  },
+  "zho_Hans": {
+   "tokens_per_sentence": 27.375494071146246,
+   "chars_per_token": 1.5611825007219173,
+   "premium_vs_english": 1.0030049599942072
+  },
+  "jpn_Jpan": {
+   "tokens_per_sentence": 38.283596837944664,
+   "chars_per_token": 1.469762279637612,
+   "premium_vs_english": 1.402664639223779
+  },
+  "kor_Hang": {
+   "tokens_per_sentence": 44.48616600790514,
+   "chars_per_token": 1.465237672145713,
+   "premium_vs_english": 1.6299192643278664
+  },
+  "arb_Arab": {
+   "tokens_per_sentence": 44.45750988142292,
+   "chars_per_token": 2.5854059700829053,
+   "premium_vs_english": 1.6288693385467576
+  },
+  "hin_Deva": {
+   "tokens_per_sentence": 120.52667984189723,
+   "chars_per_token": 1.0746558664622499,
+   "premium_vs_english": 4.415951631005394
+  },
+  "kat_Geor": {
+   "tokens_per_sentence": 141.6393280632411,
+   "chars_per_token": 1.0041370457447032,
+   "premium_vs_english": 5.189493501321458
+  },
+  "ell_Grek": {
+   "tokens_per_sentence": 133.93478260869566,
+   "chars_per_token": 1.1640746041817296,
+   "premium_vs_english": 4.90720828355237
+  },
+  "heb_Hebr": {
+   "tokens_per_sentence": 40.22529644268775,
+   "chars_per_token": 2.506976515672595,
+   "premium_vs_english": 1.473806161978205
+  },
+  "tur_Latn": {
+   "tokens_per_sentence": 44.33102766798419,
+   "chars_per_token": 3.02650290885585,
+   "premium_vs_english": 1.6242351833749682
+  },
+  "pes_Arab": {
+   "tokens_per_sentence": 70.33893280632411,
+   "chars_per_token": 1.7396007473694561,
+   "premium_vs_english": 2.5771333405742007
+  },
+  "ukr_Cyrl": {
+   "tokens_per_sentence": 68.22233201581028,
+   "chars_per_token": 1.9481467533784274,
+   "premium_vs_english": 2.4995836501212847
+  },
+  "amh_Ethi": {
+   "tokens_per_sentence": 110.41205533596838,
+   "chars_per_token": 0.7797954124417158,
+   "premium_vs_english": 4.045364034611346
+  },
+  "tam_Taml": {
+   "tokens_per_sentence": 166.82608695652175,
+   "chars_per_token": 0.9129587509180942,
+   "premium_vs_english": 6.112305854241338
+  },
+  "swh_Latn": {
+   "tokens_per_sentence": 52.848814229249015,
+   "chars_per_token": 2.5822410859525458,
+   "premium_vs_english": 1.9363165707251728
+  }
+ },
+ "Qwen3.5 (248k vocab)": {
+  "eng_Latn": {
+   "tokens_per_sentence": 27.203557312252965,
+   "chars_per_token": 4.7935343261896115,
+   "premium_vs_english": 1.0
+  },
+  "hye_Armn": {
+   "tokens_per_sentence": 98.9802371541502,
+   "chars_per_token": 1.457112051753055,
+   "premium_vs_english": 3.6385034507809664
+  },
+  "rus_Cyrl": {
+   "tokens_per_sentence": 37.08102766798419,
+   "chars_per_token": 3.7866012897724244,
+   "premium_vs_english": 1.3630948056665455
+  },
+  "deu_Latn": {
+   "tokens_per_sentence": 35.73517786561265,
+   "chars_per_token": 4.253097002543966,
+   "premium_vs_english": 1.313621503814021
+  },
+  "fra_Latn": {
+   "tokens_per_sentence": 37.980237154150196,
+   "chars_per_token": 4.10261213445728,
+   "premium_vs_english": 1.3961496549219032
+  },
+  "spa_Latn": {
+   "tokens_per_sentence": 35.991106719367586,
+   "chars_per_token": 4.311588831233012,
+   "premium_vs_english": 1.3230294224482382
+  },
+  "zho_Hans": {
+   "tokens_per_sentence": 24.783596837944664,
+   "chars_per_token": 1.72445277301543,
+   "premium_vs_english": 0.9110424990918997
+  },
+  "jpn_Jpan": {
+   "tokens_per_sentence": 31.634387351778656,
+   "chars_per_token": 1.7786905728743674,
+   "premium_vs_english": 1.1628768616055212
+  },
+  "kor_Hang": {
+   "tokens_per_sentence": 33.48913043478261,
+   "chars_per_token": 1.9463869463869463,
+   "premium_vs_english": 1.2310570286959681
+  },
+  "arb_Arab": {
+   "tokens_per_sentence": 35.612648221343875,
+   "chars_per_token": 3.227524972253052,
+   "premium_vs_english": 1.3091173265528515
+  },
+  "hin_Deva": {
+   "tokens_per_sentence": 54.71739130434783,
+   "chars_per_token": 2.3671578719254525,
+   "premium_vs_english": 2.011405739193607
+  },
+  "kat_Geor": {
+   "tokens_per_sentence": 80.26086956521739,
+   "chars_per_token": 1.7720378213335959,
+   "premium_vs_english": 2.9503814021067925
+  },
+  "ell_Grek": {
+   "tokens_per_sentence": 57.65810276679842,
+   "chars_per_token": 2.704044558697515,
+   "premium_vs_english": 2.1195059934616785
+  },
+  "heb_Hebr": {
+   "tokens_per_sentence": 49.67292490118577,
+   "chars_per_token": 2.0301577512980167,
+   "premium_vs_english": 1.825971667272067
+  },
+  "tur_Latn": {
+   "tokens_per_sentence": 39.026679841897234,
+   "chars_per_token": 3.437852892771237,
+   "premium_vs_english": 1.434616781692699
+  },
+  "pes_Arab": {
+   "tokens_per_sentence": 43.34683794466403,
+   "chars_per_token": 2.822850890190804,
+   "premium_vs_english": 1.593425354159099
+  },
+  "ukr_Cyrl": {
+   "tokens_per_sentence": 47.31719367588933,
+   "chars_per_token": 2.8088545473530333,
+   "premium_vs_english": 1.7393752270250635
+  },
+  "amh_Ethi": {
+   "tokens_per_sentence": 119.06225296442688,
+   "chars_per_token": 0.7231411474715954,
+   "premium_vs_english": 4.376716309480567
+  },
+  "tam_Taml": {
+   "tokens_per_sentence": 70.37351778656127,
+   "chars_per_token": 2.1642421859642225,
+   "premium_vs_english": 2.5869233563385396
+  },
+  "swh_Latn": {
+   "tokens_per_sentence": 49.54249011857708,
+   "chars_per_token": 2.7545724714282867,
+   "premium_vs_english": 1.8211768979295315
+  }
+ },
+ "gpt-oss (o200k)": {
+  "eng_Latn": {
+   "tokens_per_sentence": 26.554347826086957,
+   "chars_per_token": 4.910728240241134,
+   "premium_vs_english": 1.0
+  },
+  "hye_Armn": {
+   "tokens_per_sentence": 47.462450592885375,
+   "chars_per_token": 3.0387241838774153,
+   "premium_vs_english": 1.7873702229003088
+  },
+  "rus_Cyrl": {
+   "tokens_per_sentence": 37.73517786561265,
+   "chars_per_token": 3.720959463705876,
+   "premium_vs_english": 1.4210545901090315
+  },
+  "deu_Latn": {
+   "tokens_per_sentence": 34.80632411067194,
+   "chars_per_token": 4.366596638655462,
+   "premium_vs_english": 1.310758009898411
+  },
+  "fra_Latn": {
+   "tokens_per_sentence": 36.37154150197628,
+   "chars_per_token": 4.284068680721583,
+   "premium_vs_english": 1.3697019313065157
+  },
+  "spa_Latn": {
+   "tokens_per_sentence": 34.99505928853755,
+   "chars_per_token": 4.43430749682338,
+   "premium_vs_english": 1.317865515573252
+  },
+  "zho_Hans": {
+   "tokens_per_sentence": 33.15711462450593,
+   "chars_per_token": 1.2889584264640144,
+   "premium_vs_english": 1.248651062404644
+  },
+  "jpn_Jpan": {
+   "tokens_per_sentence": 44.030632411067195,
+   "chars_per_token": 1.2779236517875177,
+   "premium_vs_english": 1.6581326982473115
+  },
+  "kor_Hang": {
+   "tokens_per_sentence": 39.09683794466403,
+   "chars_per_token": 1.6672142748824748,
+   "premium_vs_english": 1.472332824768355
+  },
+  "arb_Arab": {
+   "tokens_per_sentence": 36.676877470355734,
+   "chars_per_token": 3.1338739661071746,
+   "premium_vs_english": 1.3812004614296878
+  },
+  "hin_Deva": {
+   "tokens_per_sentence": 41.790513833992094,
+   "chars_per_token": 3.0993804974936157,
+   "premium_vs_english": 1.573772931939121
+  },
+  "kat_Geor": {
+   "tokens_per_sentence": 47.41106719367589,
+   "chars_per_token": 2.9998332638599416,
+   "premium_vs_english": 1.7854351951773155
+  },
+  "ell_Grek": {
+   "tokens_per_sentence": 56.83695652173913,
+   "chars_per_token": 2.743110972026635,
+   "premium_vs_english": 2.140401146131805
+  },
+  "heb_Hebr": {
+   "tokens_per_sentence": 39.38833992094862,
+   "chars_per_token": 2.5602468578309625,
+   "premium_vs_english": 1.4833103858891825
+  },
+  "tur_Latn": {
+   "tokens_per_sentence": 38.00197628458498,
+   "chars_per_token": 3.530552810858599,
+   "premium_vs_english": 1.431101849439958
+  },
+  "pes_Arab": {
+   "tokens_per_sentence": 40.62845849802372,
+   "chars_per_token": 3.011722930246133,
+   "premium_vs_english": 1.5300115357421948
+  },
+  "ukr_Cyrl": {
+   "tokens_per_sentence": 46.44664031620553,
+   "chars_per_token": 2.861501148838397,
+   "premium_vs_english": 1.7491162132995943
+  },
+  "amh_Ethi": {
+   "tokens_per_sentence": 153.4486166007905,
+   "chars_per_token": 0.5610921501706485,
+   "premium_vs_english": 5.7786625981468385
+  },
+  "tam_Taml": {
+   "tokens_per_sentence": 52.56818181818182,
+   "chars_per_token": 2.8972913024680915,
+   "premium_vs_english": 1.979644996836974
+  },
+  "swh_Latn": {
+   "tokens_per_sentence": 39.45059288537549,
+   "chars_per_token": 3.4592225227933073,
+   "premium_vs_english": 1.485654746399732
+  }
+ },
+ "DeepSeek-V3.2 (128k vocab)": {
+  "eng_Latn": {
+   "tokens_per_sentence": 26.720355731225297,
+   "chars_per_token": 4.880218926814837,
+   "premium_vs_english": 1.0
+  },
+  "hye_Armn": {
+   "tokens_per_sentence": 80.5088932806324,
+   "chars_per_token": 1.7914206811905493,
+   "premium_vs_english": 3.013017270071373
+  },
+  "rus_Cyrl": {
+   "tokens_per_sentence": 42.28162055335969,
+   "chars_per_token": 3.3208534903830422,
+   "premium_vs_english": 1.582374912170408
+  },
+  "deu_Latn": {
+   "tokens_per_sentence": 40.47134387351779,
+   "chars_per_token": 3.755377591132163,
+   "premium_vs_english": 1.5146259383898526
+  },
+  "fra_Latn": {
+   "tokens_per_sentence": 41.33695652173913,
+   "chars_per_token": 3.769464298520307,
+   "premium_vs_english": 1.547021190044747
+  },
+  "spa_Latn": {
+   "tokens_per_sentence": 39.95454545454545,
+   "chars_per_token": 3.8838848493841818,
+   "premium_vs_english": 1.4952849376872157
+  },
+  "zho_Hans": {
+   "tokens_per_sentence": 25.09486166007905,
+   "chars_per_token": 1.7030634745629234,
+   "premium_vs_english": 0.9391664509448615
+  },
+  "jpn_Jpan": {
+   "tokens_per_sentence": 37.98517786561265,
+   "chars_per_token": 1.4813090190161546,
+   "premium_vs_english": 1.4215820420842424
+  },
+  "kor_Hang": {
+   "tokens_per_sentence": 43.89920948616601,
+   "chars_per_token": 1.4848287039121235,
+   "premium_vs_english": 1.6429126141784698
+  },
+  "arb_Arab": {
+   "tokens_per_sentence": 43.194664031620555,
+   "chars_per_token": 2.6609932971884795,
+   "premium_vs_english": 1.6165452461077623
+  },
+  "hin_Deva": {
+   "tokens_per_sentence": 74.69268774703558,
+   "chars_per_token": 1.7341015227083305,
+   "premium_vs_english": 2.79534780518472
+  },
+  "kat_Geor": {
+   "tokens_per_sentence": 104.56620553359684,
+   "chars_per_token": 1.3601459067670878,
+   "premium_vs_english": 3.913353796087423
+  },
+  "ell_Grek": {
+   "tokens_per_sentence": 71.86561264822134,
+   "chars_per_token": 2.169467055329447,
+   "premium_vs_english": 2.6895455049739283
+  },
+  "heb_Hebr": {
+   "tokens_per_sentence": 47.2796442687747,
+   "chars_per_token": 2.132923694275503,
+   "premium_vs_english": 1.769424207684627
+  },
+  "tur_Latn": {
+   "tokens_per_sentence": 54.5296442687747,
+   "chars_per_token": 2.460459553493766,
+   "premium_vs_english": 2.04075293073481
+  },
+  "pes_Arab": {
+   "tokens_per_sentence": 47.76877470355731,
+   "chars_per_token": 2.5615406892557195,
+   "premium_vs_english": 1.7877297437224955
+  },
+  "ukr_Cyrl": {
+   "tokens_per_sentence": 57.74703557312253,
+   "chars_per_token": 2.3015400410677618,
+   "premium_vs_english": 2.1611626788950113
+  },
+  "amh_Ethi": {
+   "tokens_per_sentence": 159.6096837944664,
+   "chars_per_token": 0.5394335242222567,
+   "premium_vs_english": 5.973336784882216
+  },
+  "tam_Taml": {
+   "tokens_per_sentence": 82.03656126482214,
+   "chars_per_token": 1.8565543657628794,
+   "premium_vs_english": 3.070189711918938
+  },
+  "swh_Latn": {
+   "tokens_per_sentence": 51.8498023715415,
+   "chars_per_token": 2.6319942064339075,
+   "premium_vs_english": 1.9404607817758217
+  }
+ }
+}
